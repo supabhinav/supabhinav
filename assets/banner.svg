@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-label="Abhinav Jha. Machine learning, LLM applications and backend engineering.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1b33"/><stop offset="1" stop-color="#12395b"/></linearGradient>
+    <clipPath id="r"><rect width="1000" height="250" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1000" height="250" fill="url(#bg)"/>
+    <g stroke="#4fb3d9" stroke-width="1.5" opacity=".38">
+      <path d="M740 60 830 45M740 60 830 125M740 60 830 205M740 125 830 45M740 125 830 125M740 125 830 205M740 190 830 45M740 190 830 125M740 190 830 205M830 45 920 85M830 45 920 165M830 125 920 85M830 125 920 165M830 205 920 85M830 205 920 165"/>
+    </g>
+    <g fill="#0f2c4a" stroke="#7fd0ee" stroke-width="2.5">
+      <circle cx="740" cy="60" r="9"/><circle cx="740" cy="125" r="9"/><circle cx="740" cy="190" r="9"/>
+      <circle cx="830" cy="45" r="9"/><circle cx="830" cy="125" r="9"/><circle cx="830" cy="205" r="9"/>
+    </g>
+    <g fill="#f5b54a"><circle cx="920" cy="85" r="10"/><circle cx="920" cy="165" r="10"/></g>
+    <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+      <text x="56" y="112" font-size="70" font-weight="700" fill="#ffffff">Abhinav Jha</text>
+      <text x="58" y="160" font-size="28" fill="#cfe6f3">Machine learning, LLM apps and backend</text>
+      <text x="58" y="198" font-size="22" fill="#8fbdd6">M.Tech CSE, NIT Silchar</text>
+    </g>
+  </g>
+</svg>
