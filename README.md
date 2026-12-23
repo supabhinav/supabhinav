@@ -52,7 +52,7 @@
 <a href="https://github.com/supabhinav/NewsSphere-Diversified-News-Recommendation-System"><img src="assets/newssphere.png" width="100%" alt="NewsSphere home page"></a>
 <h3>📰 NewsSphere</h3>
 <p>A live English and Hindi <strong>news recommender</strong> that personalises the feed, keeps it varied, and answers questions with sources.</p>
-<p>📈 <strong>AUC 0.684, against 0.554 for a hybrid baseline</strong></p>
+<p>📈 <strong>AUC 0.684 · NDCG@10 0.431 · 17% more diverse top 10</strong></p>
 <p><strong>Tech:</strong> PyTorch • DistilBERT • Flask • PostgreSQL • Docker</p>
 <p><a href="https://github.com/supabhinav/NewsSphere-Diversified-News-Recommendation-System"><img alt="View project" src="https://img.shields.io/badge/View%20project-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://abhinav-jha-dev.vercel.app/projects/newssphere"><img alt="Case study" src="https://img.shields.io/badge/Case%20study-764BA2?style=for-the-badge"></a> <a href="https://supabhinav-newssphere.hf.space/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-667EEA?style=for-the-badge"></a></p>
 </td>
@@ -62,7 +62,7 @@
 <a href="https://github.com/supabhinav/Prepdesk-Resume-Analyser-Assistant"><img src="assets/prepdesk.jpg" width="100%" alt="PrepDesk dashboard"></a>
 <h3>📄 PrepDesk</h3>
 <p><strong>Resume analysis and interview prep</strong>: scores a resume against a job description and answers questions with page citations.</p>
-<p>📈 <strong>Right page ranked first 88% of the time, against 56% for keyword search</strong></p>
+<p>📈 <strong>Right page ranked first 88% of the time · MRR 0.911</strong></p>
 <p><strong>Tech:</strong> FastAPI • React • pgvector • LangChain • Gemini</p>
 <p><a href="https://github.com/supabhinav/Prepdesk-Resume-Analyser-Assistant"><img alt="View project" src="https://img.shields.io/badge/View%20project-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://abhinav-jha-dev.vercel.app/projects/prepdesk"><img alt="Case study" src="https://img.shields.io/badge/Case%20study-764BA2?style=for-the-badge"></a> <a href="https://prepdesk-pink.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-667EEA?style=for-the-badge"></a></p>
 </td>
