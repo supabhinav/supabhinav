@@ -1,431 +1,55 @@
-<div align="center">
+# Abhinav Jha
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=Abhinav%20Jha&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20AI%2FML%20%7C%20Generative%20AI&descAlignY=58&descSize=18"/>
+M.Tech in Computer Science and Engineering at NIT Silchar. I build machine learning systems, retrieval and LLM applications, and the backend services around them.
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/supabhinav/) · [LeetCode](https://leetcode.com/u/supabhinav/)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=667EEA&center=true&vCenter=true&width=800&lines=Software+Engineering+%7C+AI%2FML+%7C+Generative+AI;M.Tech+CSE+%40+NIT+Silchar;Building+Scalable+%26+Intelligent+Applications;Machine+Learning+%7C+LLMs+%7C+RAG+%7C+LangChain;DSA+%7C+Backend+%7C+Full+Stack" />
+I'm interested in software engineering, AI/ML and generative AI roles. My recent work covers multimodal fake news detection, news recommendation and document question answering. I care about honest evaluation: time-based splits, strong baselines, and stating what a model can't do.
 
-<br/><br/>
+## Selected projects
 
-<a href="https://github.com/supabhinav">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### [TRIAGE: multimodal fake news detection](https://github.com/supabhinav/triage-fakenews)
 
-<a href="https://www.linkedin.com/in/supabhinav/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+Research code for a paper under review, with Ujwala Baruah. It routes each post between image-text models and LLM fact-checkers, depending on which is more trustworthy for that post.
 
-<a href="https://leetcode.com/u/supabhinav/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+- **Result:** mean AUC across three datasets rises from 0.753 to 0.812 when each dataset is held out in turn
+- **Stack:** PyTorch, CLIP, SigLIP, DeBERTa, Qwen2.5-VL, LoRA
 
-<br/><br/>
+### [NewsSphere: diversified news recommendation](https://github.com/supabhinav/NewsSphere-Diversified-News-Recommendation-System)
 
+A live English and Hindi news site that personalises the feed while keeping it varied, groups reports of the same event, and answers questions with sources.
 
-</div>
+- **Result:** AUC 0.684 on a held-out day, against 0.554 for a hybrid baseline
+- **Stack:** PyTorch, DistilBERT, Flask, PostgreSQL, Docker
+- **Demo:** [try the model](https://supabhinav-newssphere.hf.space/model/) (no account needed)
 
----
+### [Prepdesk: resume analysis and interview prep](https://github.com/supabhinav/Prepdesk-Resume-Analyser-Assistant)
 
-## 👨‍💻 About Me
+Scores a resume against a job description, and answers questions across your documents with file and page citations.
 
-🎓 **M.Tech in Computer Science & Engineering @ NIT Silchar**
+- **Result:** embedding search ranks the right page first 88% of the time, against 56% for keyword search
+- **Stack:** FastAPI, React, pgvector, LangChain, Gemini
+- **Demo:** [prepdesk-pink.vercel.app](https://prepdesk-pink.vercel.app)
 
-💻 **Software Engineering:** Interested in building scalable applications, backend systems, and efficient solutions using **C++, Python, Java, React, Spring Boot, and MySQL**.
+### [E-Commerce Customer Analytics](https://github.com/supabhinav/Ecommerce-Customer-Analytics)
 
-🤖 **AI/ML:** Exploring **Machine Learning, Artificial Intelligence, and Generative AI**, with an interest in the complete ML lifecycle from data preprocessing and feature engineering to model development, evaluation, and deployment.
+Customer segmentation, churn and lifetime value prediction, served through an API and an interactive dashboard.
 
-🧠 **Generative AI & RAG:** Currently working with **LLMs, LangChain, LCEL, embeddings, vector databases, semantic search, and Retrieval-Augmented Generation (RAG)** to build context-aware AI applications.
+- **Result:** churn ROC-AUC 0.808 on the final 90 days, which were kept out of model selection
+- **Stack:** scikit-learn, XGBoost, SHAP, FastAPI, Streamlit, Docker
 
-🔍 **Problem Solving:** Strengthening **Data Structures & Algorithms, competitive programming, system design, and software engineering fundamentals**.
+## More work
 
-⚙️ **Engineering Mindset:** Interested in combining strong software engineering practices with AI/ML to develop **reliable, scalable, and production-oriented intelligent systems**.
+- [Linux Task Scheduler Simulation](https://github.com/supabhinav/Linux-Task-Scheduler-Simulation): the ideas behind Linux's Completely Fair Scheduler, in C++
+- [Hotel Booking Application](https://github.com/supabhinav/Hotel-Booking-Applications): rooms, bookings and role-based access with Spring Boot, React and MySQL
+- [Device Monitor](https://github.com/supabhinav/CPP-Device-Monitoring): TCP telemetry server and client in C++17 with Boost.Asio
+- [DSA solutions](https://github.com/supabhinav/DSA-LC): 50 LeetCode problems, mostly in C++
 
-🚀 **Goal:** Build impactful software by bringing together **Software Engineering + Machine Learning + Generative AI** to solve real-world problems.
+## Skills
 
----
-
-# 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,java,c,javascript"/>
-</p>
-
-### 🌐 Software & Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,spring"/>
-</p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-667EEA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative%20AI-764BA2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge"/>
-</p>
-
-### 🧠 Generative AI / RAG
-
-<p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LCEL-667EEA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-764BA2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Embeddings-0A66C2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vector%20Databases-181717?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Semantic%20Search-FFA116?style=for-the-badge"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-</p>
-
-### ⚙️ Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman"/>
-</p>
-
----
-
-# 🚀 Featured Projects
-
-<table>
-<tr>
-
-<td width="50%">
-
-<h3>🏨 Hotel Booking Application</h3>
-
-<p>
-Full-stack hotel booking platform with separate
-<strong>Admin and User</strong> functionality.
-</p>
-
-<p>
-<strong>Tech:</strong><br/>
-React.js • Spring Boot • MySQL
-</p>
-
-<a href="https://github.com/supabhinav/Hotel-Booking-Applications">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-<h3>🤖 Customer Segmentation</h3>
-
-<p>
-Machine Learning project focused on identifying
-customer groups through <strong>clustering and behavioral analysis</strong>.
-</p>
-
-<p>
-<strong>Tech:</strong><br/>
-Python • Pandas • Scikit-learn • Machine Learning
-</p>
-
-<a href="https://github.com/supabhinav">
-<img src="https://img.shields.io/badge/VIEW%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-<h3>🧠 Generative AI & RAG</h3>
-
-<p>
-Exploring LLM-powered applications using
-<strong>RAG, embeddings, vector retrieval and LangChain</strong>.
-</p>
-
-<p>
-<strong>Tech:</strong><br/>
-Python • LangChain • LLMs • Vector Stores
-</p>
-
-<a href="https://github.com/supabhinav">
-<img src="https://img.shields.io/badge/EXPLORE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
-
-<h3>💻 DSA & Problem Solving</h3>
-
-<p>
-Practicing algorithmic problem solving across
-<strong>arrays, strings, linked lists, trees, graphs and dynamic programming</strong>.
-</p>
-
-<p>
-<strong>Focus:</strong><br/>
-Algorithms • Optimization • Problem Solving
-</p>
-
-<a href="https://leetcode.com/u/supabhinav/">
-<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-</td>
-
-</tr>
-</table>
-
----
-
-# 🧩 Software Engineering
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-### 💻 DSA
-
-Arrays  
-Strings  
-Linked Lists  
-Trees  
-Graphs  
-Dynamic Programming
-
-</td>
-
-<td align="center" width="25%">
-
-### ⚙️ Backend
-
-Java  
-Spring Boot  
-REST APIs  
-MySQL  
-MongoDB
-
-</td>
-
-<td align="center" width="25%">
-
-### 🌐 Frontend
-
-HTML  
-CSS  
-JavaScript  
-React.js
-
-</td>
-
-<td align="center" width="25%">
-
-### 🐳 Engineering
-
-Git  
-GitHub  
-Docker  
-Linux  
-Postman
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
----
-
-# 🤖 AI / ML & Generative AI
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="33%">
-
-### 📊 Machine Learning
-
-Data Preprocessing  
-Feature Engineering  
-Model Development  
-Model Evaluation  
-Clustering
-
-</td>
-
-<td align="center" width="33%">
-
-### 🧠 Generative AI
-
-LLMs  
-Prompt Engineering  
-Embeddings  
-LangChain  
-LCEL
-
-</td>
-
-<td align="center" width="33%">
-
-### 🔎 RAG
-
-Document Loading  
-Text Splitting  
-Vector Stores  
-Semantic Search  
-Retrieval
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
----
-
----
-
-# 🔄 RAG Learning Pipeline
-
-<div align="center">
-
-<pre>
-                    📄 Documents
-                         │
-                         ▼
-                 📥 Document Loading
-                         │
-                         ▼
-                  ✂️ Text Splitting
-                         │
-                         ▼
-                    🧮 Embeddings
-                         │
-                         ▼
-                 🗄️ Vector Database
-                         │
-                         ▼
-                  🔎 Semantic Search
-                         │
-                         ▼
-                    📚 Retrieval
-                         │
-                         ▼
-                   🧠 LLM + Prompt
-                         │
-                         ▼
-              💬 Context-Aware Answer
-</pre>
-
-</div>
-
----
-
-# 📚 Currently Learning
-
-<div align="center">
-
-| Area | Focus |
-|:---:|:---|
-| 🤖 **Machine Learning** | Model Development • Evaluation • Feature Engineering |
-| 🧠 **Generative AI** | LLMs • Prompt Engineering • AI Applications |
-| 🔎 **RAG** | Retrieval • Embeddings • Vector Databases |
-| ⛓️ **LangChain** | LCEL • Runnables • Retrievers • Chains |
-| 💻 **Software Engineering** | DSA • Backend • System Design |
-| 🐳 **Engineering Tools** | Git • Docker • Linux • APIs |
-
-</div>
-
----
-
-
-# 🎯 Career Focus
-
-<div align="center">
-
-<h3>💻 Software Engineering</h3>
-
-<p><strong>DSA • Backend • Full Stack • System Design</strong></p>
-
-<p>⬇️</p>
-
-<h3>🤖 Artificial Intelligence & Machine Learning</h3>
-
-<p><strong>Machine Learning • Deep Learning • AI Applications</strong></p>
-
-<p>⬇️</p>
-
-<h3>🧠 Generative AI</h3>
-
-<p><strong>LLMs • Embeddings • LangChain • RAG</strong></p>
-
-<p>⬇️</p>
-
-<h3>🚀 Intelligent Software Systems</h3>
-
-<p><strong>Scalable • Reliable • Production-Oriented AI Applications</strong></p>
-
-</div>
-
-
----
-
-# 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/supabhinav">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://www.linkedin.com/in/supabhinav/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://leetcode.com/u/supabhinav/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<h3>⭐ Thanks for visiting my profile!</h3>
-
-<p><strong>Build • Learn • Solve • Innovate 🚀</strong></p>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=120&section=footer" />
-
-</div>
+| Area | Tools |
+|---|---|
+| Languages | Python, C++, Java, JavaScript, SQL |
+| ML and AI | PyTorch, Transformers, scikit-learn, XGBoost, LangChain, RAG, LoRA fine-tuning |
+| Backend and web | FastAPI, Flask, Spring Boot, Express, React |
+| Data and infrastructure | PostgreSQL, pgvector, MySQL, Docker, GitHub Actions, Linux |
