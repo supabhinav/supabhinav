@@ -10,7 +10,7 @@
 <a href="https://github.com/supabhinav"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="mailto:cseabhinav2344@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
-<br><sub>🌐 <b>Portfolio with case studies and live demos:</b> <a href="https://abhinav-jha-dev.vercel.app">abhinav-jha-dev.vercel.app</a></sub>
+<br><sub>🌐 <b>Portfolio:</b> <a href="https://abhinav-jha-dev.vercel.app">abhinav-jha-dev.vercel.app</a></sub>
 
 </div>
 
